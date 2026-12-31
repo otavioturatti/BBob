@@ -1,5 +1,13 @@
 # Change Log
 
+## 4.5.1
+
+### Patch Changes
+
+- [#345](https://github.com/JiLiZART/BBob/pull/345) [`d3f00a1`](https://github.com/JiLiZART/BBob/commit/d3f00a18739be6aa576580d88c5700d5b49f9c29) Thanks [@horror894](https://github.com/horror894)! - Preserve unmatched closing tags as text and only close an open tag when its name matches.
+
+- [#347](https://github.com/JiLiZART/BBob/pull/347) [`60ccbbf`](https://github.com/JiLiZART/BBob/commit/60ccbbf862269fcf64bf3a2a2e483ef59a0463c0) Thanks [@JiLiZART](https://github.com/JiLiZART)! - Preserve the original casing, attributes, and closing tags of BBCode excluded by `onlyAllowTags`, even when `caseFreeTags` is enabled. Disallowed closing tags no longer close surrounding allowed tags. Fixes [#346](https://github.com/JiLiZART/BBob/issues/346).
+
 ## 4.5.0
 
 ### Patch Changes
